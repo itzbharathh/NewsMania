@@ -1,22 +1,17 @@
-# Welcome to your Lovable project
+## About News Mania
 
-## Project info
+News Mania is a sleek and intuitive **news aggregator** designed to simplify your daily news consumption. In today's fast-paced world, staying informed can be overwhelming with countless sources vying for your attention. This application cuts through the noise by fetching news from various reputable sources and displaying the **latest headlines** in a clean, centralized interface.
 
-**URL**: https://lovable.dev/projects/a4f965ea-fc2b-4ef3-bfd4-34c617bb3e20
+Whether you're looking for a quick overview of global events or specific updates on a topic, News Mania aims to provide a hassle-free experience, ensuring you stay updated without ever leaving the application.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## Features
 
-**Use Lovable**
+- **Real-time Headline Display:** Get the latest news headlines as they break.
+  **Use your preferred IDE**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a4f965ea-fc2b-4ef3-bfd4-34c617bb3e20) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -42,14 +37,6 @@ npm run dev
 - Click the "Edit" button (pencil icon) at the top right of the file view.
 - Make your changes and commit the changes.
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
 ## What technologies are used for this project?
 
 This project is built with:
@@ -59,15 +46,3 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/a4f965ea-fc2b-4ef3-bfd4-34c617bb3e20) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
